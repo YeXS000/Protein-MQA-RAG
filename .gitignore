@@ -1,0 +1,42 @@
+# ---- Secrets (NEVER commit) ----
+api.txt
+.env
+*.key
+*.secret
+
+# ---- Virtual environments ----
+venv_mineru/
+venv_rag/
+venv*/
+.venv/
+
+# ---- Source PDFs (large / copyrighted; not redistributed) ----
+paper/
+
+# ---- Downloaded models (large) ----
+models/
+!models/.gitkeep
+
+# ---- Generated data (large / reproducible) ----
+data/mineru_output/
+data/normalized/
+data/chunks/
+data/indexes/
+data/eval/predictions.jsonl
+data/eval/eval_report.json
+data/eval/eval_report.md
+logs/
+
+# Keep the curated test set under version control
+!data/eval/testset_50.jsonl
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# ---- OS ----
+.DS_Store
+Thumbs.db

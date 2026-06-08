@@ -1,0 +1,13 @@
+[server]
+# 关闭文件监视器：避免 Streamlit 遍历 transformers 子模块时触发
+# torchvision 等可选依赖的 ModuleNotFoundError 噪声，并加快启动。
+fileWatcherType = "none"
+headless = true
+
+[client]
+# 切到非开发者工具栏：禁用内置开发者快捷键（C=Clear cache, R=Rerun）。
+# 否则按 Ctrl+C 复制时，字母 c 会被全局监听捕获而误触“清缓存”。
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false

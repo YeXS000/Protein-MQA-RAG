@@ -1,0 +1,11 @@
+# ============================================================
+# MinERU 解析环境依赖 (venv_mineru, Python 3.12/3.13)
+# 安装顺序很重要：先装 cu128 torch（Blackwell sm_120），再装 mineru[all]。
+# 详见 scripts/01_setup_mineru_env.sh
+# ============================================================
+
+# 先单独安装（不在本文件里，由脚本用 --index-url cu128 安装）：
+#   torch torchvision  --index-url https://download.pytorch.org/whl/cu128
+
+# MinERU 全功能（含 OCR / 公式 / 表格 / 布局 模型依赖）
+mineru[all]
